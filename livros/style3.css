@@ -1,0 +1,118 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo global */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f1ff; /* lilás suave */
+  color: #3a2a56; /* violeta escuro */
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #4b0082, #7a2bc7); /* degrade violeta */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1em;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.6em;
+  color: #5a2ea6; /* violeta médio */
+  border-bottom: 2px solid #d8caff; /* lilás claro */
+  padding-bottom: 5px;
+}
+
+.book-card {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 5px solid #7a2bc7; /* destaque violeta */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(80, 0, 150, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(80, 0, 150, 0.15);
+}
+
+.book-card h3 {
+  font-size: 1.3em;
+  color: #3a2a56;
+  margin-bottom: 6px;
+}
+
+.book-card h3 span {
+  font-weight: normal;
+  color: #6f5a99; /* violeta acinzentado */
+}
+
+.book-card p {
+  margin: 4px 0;
+}
+
+.book-card .desc {
+  margin-top: 8px;
+  color: #4e3a75;
+}
+
+ul {
+  list-style: disc;
+  margin-left: 20px;
+  color: #5d4a8a; /* violeta pastel */
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #705b99; /* violeta neutro */
+  background-color: #ece2ff; /* fundo lilás */
+  border-top: 1px solid #d2c1ff;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  .book-card h3 {
+    font-size: 1.1em;
+  }
+
+  .container {
+    padding: 0 10px;
+  }
+}

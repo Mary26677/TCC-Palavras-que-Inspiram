@@ -1,0 +1,62 @@
+body {
+  font-family: 'Georgia', serif;
+  background-color: #f5f0fa; /* lilás claríssimo */
+  color: #2e1f47;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 30px 0;
+  background-color: #dcd0f5; /* violeta suave */
+  border-bottom: 3px solid #b9a3e6; /* violeta médio */
+}
+
+h1 {
+  margin: 0;
+  font-size: 3em;
+  color: #3a2766; /* violeta escuro */
+}
+
+.poema {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-left: 5px solid #a88be8; /* roxo médio delicado */
+  box-shadow: 2px 2px 10px rgba(80, 40, 120, 0.15);
+}
+
+.poema h2 {
+  margin-top: 0;
+  font-size: 1.5em;
+  color: #51378b; /* violeta intenso */
+}
+
+.autor {
+  text-align: right;
+  font-style: italic;
+  color: #7b6ca8; /* violeta acinzentado */
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #9c8ac7;
+  border-top: 1px solid #c9bcea;
+  margin-top: 50px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4b2e7f; /* roxo profundo */
+  padding: 15px 30px;
+  border-radius: 8px;
+  color: #f4f0fb;
+  box-shadow: 0 2px 8px rgba(60, 30, 100, 0.4);
+}
